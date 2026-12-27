@@ -1,6 +1,6 @@
 # Hady's MCP - Privacy policy
 
-Publisher: Hady. Contact: [architect.hady@gmail.com](mailto:architect.hady@gmail.com). Last updated: 20 December 2026.
+Publisher: Hady. Contact: [architect.hady@gmail.com](mailto:architect.hady@gmail.com). Last updated: 27 December 2026.
 
 ## In short
 
@@ -19,7 +19,7 @@ The AI assistant you connect does receive information from your model. Which ass
 | Settings, and your Anthropic API key if you enter one | To keep your choices. The key is needed only for the chat panel. | `%AppData%\MCP\settings.json`. The key is encrypted for your Windows user. |
 | What you save or record: commands, workflows, recordings of steps, review comments, sandbox scenes | So you can use them again | `%AppData%\MCP` and `%LocalAppData%\MCP`. Comments go into the model only when you publish them. |
 | Your Windows user name | To show who wrote a shared command, rated it or ran it | Only in the shared library folder, and only if you use it |
-| The settings files of Claude Desktop and Claude Code | To add this add-in's connection to them | Where those apps keep them. You can turn this off. |
+| The settings files of Claude Desktop and Claude Code | To add this add-in's connection to them, under the name "revit", when Revit starts | Where those apps keep them. You can turn this off. |
 
 ## What leaves your computer, and who receives it
 
@@ -35,9 +35,23 @@ The AI assistant you connect does receive information from your model. Which ass
 
 The add-in makes no other connection to the internet.
 
+## Does information leave your country?
+
+- **By the add-in itself: no.** It keeps its files on your own computer and sends nothing to the publisher.
+- **By the chat panel, if you use it: possibly yes.** Anthropic is a company in the United States. Your messages and the
+  model information sent with them are stored there and,
+  as Anthropic [explains](https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers), may be processed in the United States, Europe, Asia and Australia. If you do not use the panel, nothing is sent this way.
+- **By the AI assistant you connect: that depends on its provider.** Claude Desktop and Claude Code are also Anthropic's,
+  so information they send can go to the United States and other countries too. For another assistant, read its
+  provider's privacy policy.
+- **By the shared library: only if the folder is in another country.** You or your organisation choose where it is.
+
+If your model must not leave your country, do not enter an API key, and connect only an assistant whose provider
+keeps the information where you need it.
+
 ## Protection
 
-- The connection accepts requests from your own computer only.
+- The connection is open on your own computer only. Other computers cannot reach it, and requests from web sites are refused.
 - Code written by an assistant runs only after you approve it in Revit.
 - Exports to a folder other than `Documents\MCP` need your permission.
 
